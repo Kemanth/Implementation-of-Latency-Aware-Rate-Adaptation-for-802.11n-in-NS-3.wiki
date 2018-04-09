@@ -40,7 +40,7 @@
 
 
 ## ****Summary**** 
-Learned more about rate adaptation algorithms and how it is implemented in ns-3, Implemented llra rate algorithm partially in ns-3. This is still a work in progress.
+Learned more about rate adaptation algorithms and how it is implemented in ns-3, Implemented llra rate adaptation algorithm partially in ns-3. This is still a work in progress.
 
 ### ****List of files added:****
 * ns-3-dev/src/wifi/model/llra_wifi_manager.cc
