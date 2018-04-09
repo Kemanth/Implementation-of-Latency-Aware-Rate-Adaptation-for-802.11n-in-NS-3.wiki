@@ -4,6 +4,7 @@
 * Started reading the LLRA research paper from http://ieeexplore.ieee.org/document/7218505/
 * Understood the LLRA algorithm.
 * Prepared a summary of the paper and sent for review to the instructor
+
   https://docs.google.com/document/d/1eGxC8RJB2UxP8u0RqoxU9YPsWj5iDWkiMWcA0TKEB6I/edit
 
 ### ****Week 2****
