@@ -1,4 +1,4 @@
-# ****This is a wiki for Assignment in CS821****
+# ****This is a wiki for Assignment #1 in CS821****
 ## ****Weekly Progress****
 ### ****Week 1****
 * Started reading the LLRA research paper from http://ieeexplore.ieee.org/document/7218505/
